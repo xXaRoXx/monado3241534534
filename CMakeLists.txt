@@ -129,7 +129,7 @@ find_package(ZLIB MODULE)
 find_package(cJSON MODULE)
 find_package(LeapV2 MODULE)
 find_package(LeapSDK 5 CONFIG)
-find_package(ONNXRuntime MODULE)
+
 if(NOT WIN32)
 	find_package(EGL MODULE)
 	find_package(Percetto MODULE)
