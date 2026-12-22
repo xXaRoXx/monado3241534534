@@ -106,7 +106,7 @@ find_package(Vulkan MODULE)
 find_package(HIDAPI MODULE)
 find_package(bluetooth MODULE)
 find_package(OpenHMD MODULE)
-
+find_package(ONNXRuntime MODULE)
 set(OPENCV_COMMON_COMPONENTS
     core
     highgui
